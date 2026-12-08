@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nadia Kapoor — UI/UX &amp; Creative Product Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nadia Kapoor, a UI/UX &amp; Creative Designer crafting clear, human-centered digital products, design systems, and brand experiences."
+    />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Instrument Serif, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Nadia Kapoor Home">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>Nadia Kapoor</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div class="mobile-nav" id="mobileNav">
+        <ul>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#process">Design Process</a></li>
+          <li><a href="#about">About &amp; Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-sm">Start a Project</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="availability-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Available for select product &amp; brand collaborations</span>
+              </div>
+
+              <h1 class="hero-title">
+                Designing digital products with
+                <span class="serif-italic">clarity</span>, craft, and measurable
+                impact.
+              </h1>
+
+              <p class="hero-lead">
+                I'm Nadia Kapoor, a UI/UX &amp; Creative Designer partnering with
+                early-stage startups and product teams to turn complex workflows
+                into intuitive, memorable interfaces and scalable design systems.
+              </p>
+
+              <div class="hero-cta-group">
+                <a href="#work" class="btn btn-primary">
+                  <span>View Selected Work</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+              </div>
+            </div>
+
+            <aside class="hero-aside" aria-label="Career highlights">
+              <div class="stat-card">
+                <span class="eyebrow">Overview</span>
+                <p style="margin: 0.65rem 0 0; color: var(--ink-secondary); font-size: 0.94rem;">
+                  Based in Bengaluru &amp; working globally. Focused on SaaS
+                  product design, design systems, and editorial web experiences.
+                </p>
+              </div>
+              <div class="stat-row">
+                <div class="stat-card">
+                  <div class="stat-value">6+ yrs</div>
+                  <div class="stat-label">Product &amp; UI/UX craft</div>
+                </div>
+                <div class="stat-card">
+                  <div class="stat-value">24+</div>
+                  <div class="stat-label">Shipped launches</div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <div class="client-marquee">
+            <span class="eyebrow">Selected collaborations</span>
+            <div class="client-logos" aria-label="Past clients and teams">
+              <span>Kinetix Pay</span>
+              <span>Verve Health</span>
+              <span>Monoform Studio</span>
+              <span>Looma Cloud</span>
+              <span>Arcadia Press</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Work -->
+      <section class="section section-bordered" id="work">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">01 / Selected Work</span>
+              <h2 class="section-title">Featured Case Studies</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+              <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button class="filter-btn" type="button" data-filter="product" role="tab" aria-selected="false">
+                Product Design
+              </button>
+              <button class="filter-btn" type="button" data-filter="systems" role="tab" aria-selected="false">
+                Design Systems
+              </button>
+              <button class="filter-btn" type="button" data-filter="brand" role="tab" aria-selected="false">
+                Brand &amp; Web
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Project 1 -->
+            <article
+              class="project-card reveal"
+              data-category="product"
+              data-project="kinetix"
+              tabindex="0"
+              role="button"
+              aria-label="Open case study: Kinetix Treasury Workspace"
+            >
+              <div class="project-thumb thumb-fintech">
+                <div class="ui-preview" aria-hidden="true">
+                  <div class="preview-topbar">
+                    <div class="preview-dots"><span></span><span></span><span></span></div>
+                    <span>kinetix.app/treasury</span>
+                  </div>
+                  <div class="preview-metrics">
+                    <div class="preview-box">
+                      <span>Net Cashflow</span>
+                      <strong>$2.48M</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Runway</span>
+                      <strong>18.4 mo</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Pending</span>
+                      <strong>4 Approvals</strong>
+                    </div>
+                  </div>
+                  <div class="preview-bars">
+                    <i style="height: 38%"></i>
+                    <i style="height: 55%"></i>
+                    <i style="height: 46%"></i>
+                    <i style="height: 74%"></i>
+                    <i class="active" style="height: 92%"></i>
+                    <i style="height: 68%"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>FINTECH · B2B SAAS</span>
+                  <span>2026</span>
+                </div>
+                <h3 class="project-title">Kinetix Treasury Workspace</h3>
+                <p class="project-desc">
+                  Redesigned multi-currency cashflow approvals and forecasting
+                  dashboards, cutting daily finance reconciliation time by 42%.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-list">
+                    <span class="tag">UX Research</span>
+                    <span class="tag">Product UI</span>
+                  </div>
+                  <span class="read-more">Read case study &rarr;</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article
+              class="project-card reveal"
+              data-category="product"
+              data-project="verve"
+              tabindex="0"
+              role="button"
+              aria-label="Open case study: Verve Care Companion"
+            >
+              <div class="project-thumb thumb-health">
+                <div class="ui-preview" aria-hidden="true">
+                  <div class="preview-topbar">
+                    <div class="preview-dots"><span></span><span></span><span></span></div>
+                    <span>Verve Patient App</span>
+                  </div>
+                  <div class="preview-metrics">
+                    <div class="preview-box">
+                      <span>Today's Plan</span>
+                      <strong>3 / 4 Done</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Check-in</span>
+                      <strong>9:30 AM</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Care Team</span>
+                      <strong>Online</strong>
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 0.5rem; align-items: center;">
+                    <div style="flex: 1; height: 10px; border-radius: 99px; background: #d1fae5; overflow: hidden;">
+                      <div style="width: 75%; height: 100%; background: #15803d;"></div>
+                    </div>
+                    <span style="font-size: 0.72rem; font-family: var(--font-mono); color: #15803d;">75%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>DIGITAL HEALTH · MOBILE</span>
+                  <span>2025</span>
+                </div>
+                <h3 class="project-title">Verve Care Companion</h3>
+                <p class="project-desc">
+                  An accessible post-visit care and medication companion designed
+                  with older adults, lifting 30-day adherence from 58% to 84%.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-list">
+                    <span class="tag">Mobile UX</span>
+                    <span class="tag">Accessibility</span>
+                  </div>
+                  <span class="read-more">Read case study &rarr;</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article
+              class="project-card reveal"
+              data-category="systems"
+              data-project="forma"
+              tabindex="0"
+              role="button"
+              aria-label="Open case study: Forma Multi-Brand Design System"
+            >
+              <div class="project-thumb thumb-system">
+                <div class="ui-preview" aria-hidden="true">
+                  <div class="preview-topbar">
+                    <div class="preview-dots"><span></span><span></span><span></span></div>
+                    <span>forma.tokens.json</span>
+                  </div>
+                  <div class="preview-tokens">
+                    <div class="swatch" style="background: #121212;"></div>
+                    <div class="swatch" style="background: #1d4ed8;"></div>
+                    <div class="swatch" style="background: #e4e1d8;"></div>
+                    <div class="swatch" style="background: #faf9f6;"></div>
+                  </div>
+                  <div class="preview-metrics">
+                    <div class="preview-box">
+                      <span>Components</span>
+                      <strong>64 Core</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>WCAG AA</span>
+                      <strong>100% Pass</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Adoption</span>
+                      <strong>9 Squads</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>DESIGN SYSTEMS · FIGMA</span>
+                  <span>2025</span>
+                </div>
+                <h3 class="project-title">Forma Design System</h3>
+                <p class="project-desc">
+                  Unified 4 fragmented product surfaces into a token-driven Figma
+                  and React component library, halving design-to-dev handoff time.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-list">
+                    <span class="tag">Design Tokens</span>
+                    <span class="tag">Documentation</span>
+                  </div>
+                  <span class="read-more">Read case study &rarr;</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article
+              class="project-card reveal"
+              data-category="brand"
+              data-project="arcadia"
+              tabindex="0"
+              role="button"
+              aria-label="Open case study: Arcadia Architectural Journal"
+            >
+              <div class="project-thumb thumb-editorial">
+                <div class="ui-preview" aria-hidden="true">
+                  <div class="preview-topbar">
+                    <div class="preview-dots"><span></span><span></span><span></span></div>
+                    <span>arcadia.press/issue-14</span>
+                  </div>
+                  <div style="border-top: 1px solid #e4e1d8; border-bottom: 1px solid #e4e1d8; padding: 0.7rem 0;">
+                    <div style="font-family: var(--font-serif); font-style: italic; font-size: 1.35rem; line-height: 1.1;">
+                      Materials of Quiet Space
+                    </div>
+                    <div style="font-size: 0.72rem; color: var(--ink-muted); margin-top: 0.3rem;">
+                      Issue 14 · Architecture &amp; Tactile Objects
+                    </div>
+                  </div>
+                  <div class="preview-metrics">
+                    <div class="preview-box">
+                      <span>Read Time</span>
+                      <strong>+38% Avg</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Subscribers</span>
+                      <strong>2.1x Growth</strong>
+                    </div>
+                    <div class="preview-box">
+                      <span>Typography</span>
+                      <strong>Editorial Grid</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>ART DIRECTION · EDITORIAL WEB</span>
+                  <span>2024</span>
+                </div>
+                <h3 class="project-title">Arcadia Journal &amp; Identity</h3>
+                <p class="project-desc">
+                  Crafted the visual identity, modular editorial reading grid, and
+                  membership checkout flow for an independent architecture publication.
+                </p>
+                <div class="project-footer">
+                  <div class="tag-list">
+                    <span class="tag">Art Direction</span>
+                    <span class="tag">Web Design</span>
+                  </div>
+                  <span class="read-more">Read case study &rarr;</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process & Capabilities -->
+      <section class="section section-bordered" id="process">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">02 / Methodology</span>
+              <h2 class="section-title">How I Approach Design</h2>
+            </div>
+            <p class="section-subtitle">
+              Great design balances user empathy, business clarity, and engineering
+              feasibility from the first sketch to production QA.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <div class="process-card reveal">
+              <div class="process-step">STEP 01</div>
+              <h3>Discover &amp; Frame</h3>
+              <p>
+                Stakeholder interviews, usability audits, and behavioral data to
+                surface the real friction before touching pixels.
+              </p>
+            </div>
+            <div class="process-card reveal">
+              <div class="process-step">STEP 02</div>
+              <h3>Structure &amp; Flow</h3>
+              <p>
+                Information architecture, task flows, and low-fidelity wireframes
+                validated quickly with real users.
+              </p>
+            </div>
+            <div class="process-card reveal">
+              <div class="process-step">STEP 03</div>
+              <h3>Craft &amp; Prototype</h3>
+              <p>
+                High-craft visual interfaces, responsive layouts, micro-interactions,
+                and interactive Figma prototypes.
+              </p>
+            </div>
+            <div class="process-card reveal">
+              <div class="process-step">STEP 04</div>
+              <h3>Systemize &amp; Ship</h3>
+              <p>
+                Tokenized specs, accessibility checks, and close pairing with
+                engineers so shipped UI matches intent.
+              </p>
+            </div>
+          </div>
+
+          <div class="capabilities-strip reveal">
+            <div class="cap-group">
+              <h4>Product &amp; UX</h4>
+              <p>User Research, IA &amp; Flows, Wireframing, Rapid Prototyping, Usability Testing</p>
+            </div>
+            <div class="cap-group">
+              <h4>Visual &amp; Systems</h4>
+              <p>UI Direction, Design Systems, Design Tokens, Typography, WCAG Accessibility</p>
+            </div>
+            <div class="cap-group">
+              <h4>Toolkit</h4>
+              <p>Figma, Framer, Principle, Notion, Linear, HTML / CSS / React Foundations</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Experience -->
+      <section class="section section-bordered" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">03 / Background</span>
+              <h2 class="section-title">About &amp; Experience</h2>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="portrait-card reveal">
+              <div class="avatar-monogram" aria-hidden="true">N</div>
+              <p class="about-bio">
+                I believe the best interfaces feel effortless—never loud for the
+                sake of decoration, yet rich with thoughtful detail. Over the past
+                six years, I've led end-to-end design across fintech, healthcare,
+                and creative publishing tools.
+              </p>
+              <p class="about-bio" style="margin-bottom: 0;">
+                Outside of product sprints, I study Swiss editorial typography,
+                build small interactive web experiments, and mentor junior designers
+                on portfolio storytelling.
+              </p>
+            </div>
+
+            <div class="experience-list reveal">
+              <div class="exp-item">
+                <div>
+                  <div class="exp-role">Senior Product Designer</div>
+                  <div class="exp-company">Kinetix Financial Technologies</div>
+                </div>
+                <div class="exp-years">2024 — Present</div>
+              </div>
+              <div class="exp-item">
+                <div>
+                  <div class="exp-role">Lead UI/UX Designer</div>
+                  <div class="exp-company">Verve Digital Health</div>
+                </div>
+                <div class="exp-years">2022 — 2024</div>
+              </div>
+              <div class="exp-item">
+                <div>
+                  <div class="exp-role">Visual &amp; Interaction Designer</div>
+                  <div class="exp-company">Monoform Design Studio</div>
+                </div>
+                <div class="exp-years">2020 — 2022</div>
+              </div>
+              <div class="exp-item">
+                <div>
+                  <div class="exp-role">B.Des in Communication Design</div>
+                  <div class="exp-company">National Institute of Design</div>
+                </div>
+                <div class="exp-years">2016 — 2020</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonials -->
+          <div class="testimonials-grid">
+            <div class="quote-card reveal">
+              <blockquote>
+                “Nadia has a rare ability to take an ambiguous, technical product
+                problem and distill it into calm, intuitive workflows our customers
+                understood on day one.”
+              </blockquote>
+              <div class="quote-author">
+                <strong>Rohan Mehta</strong> — VP of Product, Kinetix Pay
+              </div>
+            </div>
+            <div class="quote-card reveal">
+              <blockquote>
+                “Her design system work transformed how our designers and frontend
+                engineers ship. Every component came with clear edge cases and
+                accessibility built in.”
+              </blockquote>
+              <div class="quote-author">
+                <strong>Claire Lin</strong> — Engineering Lead, Verve Health
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section-bordered" id="contact">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div>
+              <span class="eyebrow">04 / Contact</span>
+              <h2 class="section-title" style="margin-top: 0.6rem;">
+                Let's build something <span class="serif-italic">thoughtful</span>.
+              </h2>
+              <p style="color: var(--ink-secondary); margin: 1rem 0 0; max-width: 40ch;">
+                Open to full-time senior product design roles, design system audits,
+                and select creative direction engagements.
+              </p>
+
+              <div class="email-copy-box">
+                <span id="emailText">hello@nadiakapoor.design</span>
+                <button class="btn btn-secondary btn-sm" type="button" id="copyEmailBtn">
+                  Copy
+                </button>
+              </div>
+
+              <div class="social-row">
+                <a class="social-link" href="#contact" aria-label="Dribbble profile">Dribbble &nearr;</a>
+                <a class="social-link" href="#contact" aria-label="Behance profile">Behance &nearr;</a>
+                <a class="social-link" href="#contact" aria-label="LinkedIn profile">LinkedIn &nearr;</a>
+                <a class="social-link" href="#contact" aria-label="Read.cv profile">Read.cv &nearr;</a>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-field">
+                <label for="nameInput">Your Name</label>
+                <input id="nameInput" name="name" type="text" placeholder="Alex Rivera" required />
+              </div>
+              <div class="form-field">
+                <label for="emailInput">Email Address</label>
+                <input id="emailInput" name="email" type="email" placeholder="alex@company.com" required />
+              </div>
+              <div class="form-field">
+                <label for="scopeInput">Project Type</label>
+                <select id="scopeInput" name="scope">
+                  <option value="Product Design">Product / UX Design</option>
+                  <option value="Design System">Design System</option>
+                  <option value="Brand & Web">Brand &amp; Editorial Web</option>
+                  <option value="Full-Time Role">Full-Time Opportunity</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="messageInput">Tell me about your project</label>
+                <textarea id="messageInput" name="message" rows="4" placeholder="Timeline, goals, or a link to what you're building..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>&copy; <span id="yearNow">2026</span> Nadia Kapoor. Crafted with minimal HTML, CSS &amp; JS.</span>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <!-- Case Study Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="caseStudyModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close case study">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="modal-header">
+          <span class="eyebrow" id="modalCategory">Category</span>
+          <h3 class="modal-title" id="modalTitle">Case Study Title</h3>
+          <p id="modalSummary" style="color: var(--ink-secondary); margin: 0;"></p>
+        </div>
+
+        <div class="modal-facts">
+          <div>
+            <div class="modal-fact-label">Role</div>
+            <div class="modal-fact-value" id="modalRole">—</div>
+          </div>
+          <div>
+            <div class="modal-fact-label">Timeline</div>
+            <div class="modal-fact-value" id="modalTimeline">—</div>
+          </div>
+          <div>
+            <div class="modal-fact-label">Key Deliverables</div>
+            <div class="modal-fact-value" id="modalDeliverables">—</div>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h4>The Challenge</h4>
+          <p id="modalChallenge"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Research &amp; Key Insights</h4>
+          <ul id="modalInsights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Design Solution</h4>
+          <p id="modalSolution"></p>
+        </div>
+
+        <div class="modal-outcome" id="modalOutcome"></div>
+
+        <div class="modal-nav">
+          <button class="btn btn-secondary btn-sm" type="button" id="modalPrevBtn">&larr; Previous Project</button>
+          <button class="btn btn-secondary btn-sm" type="button" id="modalNextBtn">Next Project &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
