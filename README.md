@@ -1,24 +1,45 @@
-# UI/UX & Creative Designer Portfolio
+# Tharika Nayaki — Personal Portfolio (React + Vite)
 
-A clean, minimal, light-themed static portfolio built with semantic HTML, CSS custom properties, and vanilla JavaScript. No build tools or dependencies required.
+A responsive, dark-themed personal portfolio built with **React.js**, **Vite**, **Framer Motion**, and **Lucide React**.
 
-## Files
+## Structure
 
-- `index.html` — Page structure, hero, filterable case studies, process, background, testimonials, contact section, and case study modal.
-- `styles.css` — Clean minimal light design tokens, editorial typography, responsive layout, custom UI preview thumbnails, and modal styles.
-- `script.js` — Discipline filter tabs, dynamic case study modal with keyboard/previous/next navigation, clipboard email copy, form validation, and scroll reveals.
-
-## Preview Locally
-
-Double-click `index.html` to open it directly in any browser, or serve the folder locally:
-
-```powershell
-python -m http.server 8080
+```text
+src/
+├── components/
+│   ├── About.jsx
+│   ├── Achievements.jsx
+│   ├── Contact.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── Navbar.jsx
+│   ├── Projects.jsx
+│   ├── SectionHeader.jsx
+│   └── Skills.jsx
+├── data/
+│   └── portfolioData.js
+├── App.jsx
+├── index.css
+└── main.jsx
 ```
 
-## Quick Customization
+## Getting Started
 
-1. **Identity & Bio (`index.html`)**: Replace `Nadia Kapoor`, the monogram `N`, the availability badge, bio paragraphs, experience timeline, and social links.
-2. **Case Studies (`index.html` & `script.js`)**: Update the cards under `#work` in `index.html` and their detailed case study entries inside `CASE_STUDIES` in `script.js`.
-3. **Palette & Fonts (`styles.css`)**: Adjust `:root` variables (`--bg`, `--ink`, `--accent`, `--border`) at the top of `styles.css`.
-4. **Contact Form (`script.js` / `index.html`)**: Wire `#contactForm` to a static form backend such as Formspree or Web3Forms when deploying.
+```powershell
+npm install
+npm run dev
+```
+
+Build for production:
+
+```powershell
+npm run build
+npm run preview
+```
+
+## Customizing Placeholders
+
+Edit `src/data/portfolioData.js` to replace:
+- `PROFILE.socials` (`email`, `linkedin`, `github`)
+- `ACHIEVEMENTS_PLACEHOLDERS` (certifications, hackathons, symposiums, and paper presentations)
+- `PROJECTS` repository links (`repoPlaceholder` / add live URLs)
